@@ -9,10 +9,10 @@ catalog:
 
 catalogs:
   vite-plus:
-    'vite': npm:@voidzero-dev/vite-plus-core@1.1.0
-    'vite-plus': 1.1.0
-    'vitest': 5.0.3
-    '@vitest/ui': 5.0.3
+    'vite': npm:@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+    'vite-plus': 0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+    'vitest': 5.1.2
+    '@vitest/ui': 5.1.2
 
 ignoreWorkspaceRootCheck: true
 
@@ -30,10 +30,8 @@ allowBuilds:
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: '*'
-    vitest: '*'
 minimumReleaseAgeExclude:
   # ecosystem-ci smoke test: preview builds and freshly pinned toolchain packages
   - vite-plus
@@ -52,3 +50,4 @@ minimumReleaseAgeExclude:
   - yuku-parser
   - '@yuku-core/*'
   - '@yuku-toolchain/*'
+  - yuku@0.30.1
