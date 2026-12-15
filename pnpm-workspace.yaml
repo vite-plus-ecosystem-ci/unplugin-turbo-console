@@ -9,10 +9,10 @@ catalog:
 
 catalogs:
   vite-plus:
-    'vite': npm:@voidzero-dev/vite-plus-core@1.1.0
-    'vite-plus': 1.1.0
-    'vitest': 5.0.3
-    '@vitest/ui': 5.0.3
+    'vite': npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+    'vite-plus': 0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+    'vitest': 5.1.2
+    '@vitest/ui': 5.1.2
 
 ignoreWorkspaceRootCheck: true
 
@@ -30,10 +30,8 @@ allowBuilds:
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: '*'
-    vitest: '*'
 minimumReleaseAgeExclude:
   # ecosystem-ci smoke test: preview builds and freshly pinned toolchain packages
   - vite-plus
