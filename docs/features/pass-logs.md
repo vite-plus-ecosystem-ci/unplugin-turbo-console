@@ -20,7 +20,7 @@ import '~console'
 ```svelte [SvelteKit]
 <!-- +page.svelte -->
 <script lang="ts">
-import '~console'
+  import '~console'
 </script>
 ```
 

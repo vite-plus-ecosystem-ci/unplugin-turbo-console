@@ -1,7 +1,7 @@
 <script lang="ts">
-	function handleClick() {
-		console.log('hello svelte-kit');
-	}
+  function handleClick() {
+    console.log('hello svelte-kit')
+  }
 </script>
 
 <h1>Welcome to SvelteKit</h1>
